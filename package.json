@@ -1,0 +1,50 @@
+{
+  "name": "dsh-task-hud",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Windows desktop task island for DeepSeek Harness and Doubao Work: live counts, hover details, attention and completion chimes, click-to-jump, edge snapping and a minimized right-side rail.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "node tests/store.test.mjs",
+    "build": "powershell -NoProfile -ExecutionPolicy Bypass -File build.ps1"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "windows",
+    "wpf",
+    "floating-widget",
+    "doubao-work",
+    "ui-automation",
+    "task-monitor"
+  ],
+  "author": "baixinrui7-gif",
+  "license": "MIT",
+  "homepage": "https://github.com/baixinrui7-gif/dsh-task-island#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/baixinrui7-gif/dsh-task-island.git"
+  },
+  "bugs": {
+    "url": "https://github.com/baixinrui7-gif/dsh-task-island/issues"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.1"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4",
+    "node": ">=20"
+  }
+}

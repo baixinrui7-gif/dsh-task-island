@@ -1,0 +1,16 @@
+# Runtime and editor junk
+node_modules/
+*.log
+*.tmp
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local build/debug files that are not part of the source tree
+widget/err.txt
+widget/out.txt
+widget/hud-console.exe
+widget/*.pdb
+widget/*.dll
+*.zip
